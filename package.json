@@ -40,7 +40,9 @@
   },
   "pnpm": {
     "overrides": {
-      "@xenova/transformers>sharp": "^0.35.5"
+      "@ts-morph/common>minimatch": "^11.0.8",
+      "@xenova/transformers>sharp": "^0.35.5",
+      "onnx-proto>protobufjs": "^7.6.6"
     }
   }
 }
