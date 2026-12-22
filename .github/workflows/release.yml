@@ -33,9 +33,10 @@ jobs:
           cache: 'pnpm'
           registry-url: 'https://registry.npmjs.org'
 
-      # Ensure npm 11.5.1+ for trusted publishing support
+      # Trusted publishing needs npm 11.5.1+. npm 12 breaks our changesets and pnpm versions:
+      # published versions look unpublished, and publishing fails on the --git-checks flag.
       - name: Update npm
-        run: npm install -g npm@latest
+        run: npm install -g npm@11
 
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
