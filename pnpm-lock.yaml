@@ -123,8 +123,8 @@ importers:
         specifier: ^0.25.10
         version: 0.25.10
       zod:
-        specifier: ^4.1.13
-        version: 4.1.13
+        specifier: ^4.6.6
+        version: 4.6.7
     devDependencies:
       '@types/better-sqlite3':
         specifier: ^7.6.13
@@ -219,8 +219,8 @@ importers:
         specifier: workspace:*
         version: link:../logger
       zod:
-        specifier: ^4.1.13
-        version: 4.1.13
+        specifier: ^4.6.6
+        version: 4.6.7
     devDependencies:
       '@types/node':
         specifier: ^22.0.0
@@ -244,8 +244,8 @@ importers:
         specifier: workspace:*
         version: link:../logger
       zod:
-        specifier: ^4.1.13
-        version: 4.1.13
+        specifier: ^4.6.6
+        version: 4.6.7
     devDependencies:
       '@types/node':
         specifier: ^22.0.0
@@ -5566,8 +5566,8 @@ packages:
     engines: {node: '>=12.20'}
     dev: true
 
-  /zod@4.1.13:
-    resolution: {integrity: sha512-AvvthqfqrAhNH9dnfmrfKzX5upOdjUVJYFqNSlkmGf64gRaTzlPwz99IHYnVs28qYAybvAlBV+H7pn0saFY4Ig==}
+  /zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
     dev: false
 
   /zwitch@2.0.4:
