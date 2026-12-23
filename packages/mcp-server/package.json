@@ -21,7 +21,7 @@
     "@lytics/dev-agent-subagents": "workspace:*",
     "@lytics/dev-agent-types": "workspace:*",
     "@lytics/kero": "workspace:*",
-    "zod": "^4.1.13"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
